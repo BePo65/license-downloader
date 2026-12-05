@@ -43,12 +43,12 @@
     "rc": "^1.2.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
+    "@biomejs/biome": "^2.6.9",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-angular": "^21.2.4",
-    "commit-and-tag-version": "^13.3.0",
+    "commit-and-tag-version": "^13.5.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "temp": "^0.9.4"
   },
   "lint-staged": {
